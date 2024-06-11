@@ -1,0 +1,1 @@
+Workshop patrocinato dal Dipartimento di Psicologia dello Sviluppo e della Socializzazione,  Università degli Studi di Padova e finanziato all'interno del progetto SID Skilled Readers (PI Francesco Vespignani) con la collaborazione di Psicostat.
